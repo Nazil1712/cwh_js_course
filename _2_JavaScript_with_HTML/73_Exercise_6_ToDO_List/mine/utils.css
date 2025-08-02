@@ -1,0 +1,19 @@
+.flex{
+  display: flex;
+}
+
+.flex-hc{
+  display: flex;
+  justify-content: center;
+}
+
+.flex-vc{
+  display: flex;
+  align-items: center;
+}
+
+.flex-c{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

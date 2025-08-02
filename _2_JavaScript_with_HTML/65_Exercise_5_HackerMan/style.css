@@ -1,0 +1,25 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  background-color: black;
+  color: green;
+  /* background-image: url('/_3_cwh_JS_Course/_3_img/hackerman.jpg');
+  background-size: cover;
+  text-shadow: 1px 0px green;
+  background-repeat: no-repeat; */
+  font-size: 25px;
+}
+
+h1{
+  margin-bottom: 15px;
+}
+
+.flex{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
